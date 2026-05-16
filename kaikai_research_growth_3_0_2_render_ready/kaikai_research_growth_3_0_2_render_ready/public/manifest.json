@@ -1,0 +1,10 @@
+{
+  "name": "开开的科研成长计划 3.0",
+  "short_name": "科研成长",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f4fffb",
+  "theme_color": "#b8f2e6",
+  "description": "每日计划、AI复盘、成长档案、周报月报。",
+  "icons": []
+}

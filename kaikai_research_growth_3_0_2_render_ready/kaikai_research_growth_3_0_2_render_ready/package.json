@@ -1,0 +1,19 @@
+{
+  "name": "kaikai-research-growth-3-0",
+  "version": "3.0.0",
+  "type": "module",
+  "description": "开开的科研成长计划 3.0：云同步 + AI复盘 + PWA",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "openai": "^4.77.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

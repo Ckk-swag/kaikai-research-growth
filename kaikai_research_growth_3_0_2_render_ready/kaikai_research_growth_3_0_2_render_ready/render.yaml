@@ -1,0 +1,14 @@
+services:
+  - type: web
+    name: kaikai-research-growth
+    env: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    envVars:
+      - key: APP_SECRET
+        generateValue: true
+      - key: OPENAI_MODEL
+        value: gpt-4.1-mini
+      # 如果你要启用 AI 复盘，在 Render 后台手动添加：
+      # OPENAI_API_KEY=你的 OpenAI API Key
